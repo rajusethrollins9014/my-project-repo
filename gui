@@ -1,0 +1,11 @@
+@lpv-media32 ~]# ps -eo pid,ppid,cmd,%mem,%cpu,comm --sort=-%cpu | head -n 10
+    PID    PPID CMD                         %MEM %CPU COMMAND
+302396       1 bpbkarv -r 3024000 -dt 0 -t  0.8 19.6 bpbkarv
+203873  203729 bptm -w -pid 203729 -c HP-F  0.1 15.2 bptm
+324890       1 bpbkarv -r 3024000 -dt 0 -t  0.1 14.9 bpbkarv
+260969       1 bpbkarv -r 3024000 -dt 0 -t  0.7 14.7 bpbkarv
+324941       1 bpbkarv -r 3024000 -dt 0 -t  0.1 13.7 bpbkarv
+324913       1 bpbkarv -r 3024000 -dt 0 -t  0.1 13.6 bpbkarv
+324922       1 bpbkarv -r 3024000 -dt 0 -t  0.1 13.6 bpbkarv
+324910       1 bpbkarv -r 3024000 -dt 0 -t  0.1 13.4 bpbkarv
+324915       1 bpbkarv -r 3024000 -dt 0 -t  0.2 13.4 bpbkarv
